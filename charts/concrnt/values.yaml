@@ -64,7 +64,7 @@ activitypub:
 
 hyperproxy:
   enabled: true
-  image: ghcr.io/concrnt/hyperproxy:v0.5.1
+  image: ghcr.io/concrnt/hyperproxy:v1.0.2
 
 legal:
   tos: ""

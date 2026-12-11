@@ -107,7 +107,7 @@ mediaserver:
 
 hyperproxy:
   enabled: true
-  image: ghcr.io/concrnt/hyperproxy:v0.5.1
+  image: ghcr.io/concrnt/hyperproxy:v1.0.2
   # hyperproxy を別の場所で動かしているときの宛先(例
   # hyperproxy.hyperproxy.svc.cluster.local)。指定するとこのチャートは
   # hyperproxy を立てず、/summary と /image をこの host の :8000 へ流す
