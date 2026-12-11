@@ -33,7 +33,7 @@ jobs:
         if: steps.changes.outputs.chart == 'true'
         uses: azure/setup-helm@v5
         with:
-          version: v4.3.2
+          version: v4.3.3
 
       - name: Run chart-releaser
         if: steps.changes.outputs.chart == 'true'
